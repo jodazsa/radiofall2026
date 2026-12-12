@@ -179,45 +179,45 @@ banks:
     name: "Christmas"
     stations:
       0:
-        name: "181.FM Christmas Mix"
+        name: "SomaFM Christmas Lounge"
         type: stream
-        url: "https://listen.181fm.com/181-xmix_128k.mp3"
+        url: "https://ice5.somafm.com/christmas-128-mp3"
       1:
-        name: "181.FM Christmas Classics"
+        name: "SomaFM Christmas Rocks"
         type: stream
-        url: "https://listen.181fm.com/181-xtraditional_128k.mp3"
+        url: "https://ice5.somafm.com/xmasrocks-128-mp3"
       2:
-        name: "181.FM Christmas Oldies"
+        name: "SomaFM Xmas in Frisko"
         type: stream
-        url: "https://listen.181fm.com/181-xoldies_128k.mp3"
+        url: "https://ice5.somafm.com/xmasinfrisko-128-mp3"
       3:
-        name: "181.FM Christmas Standards"
+        name: "SomaFM Department Store Christmas"
         type: stream
-        url: "https://listen.181fm.com/181-xstandards_128k.mp3"
+        url: "https://ice5.somafm.com/deptstore-128-mp3"
       4:
-        name: "181.FM Christmas Swing"
+        name: "Happy Christmas Radio"
         type: stream
-        url: "https://listen.181fm.com/181-xswing_128k.mp3"
+        url: "https://stream.halloweenradio.net/listen/happy_christmas_radio/mp3"
       5:
-        name: "181.FM Christmas Country"
+        name: "Merry Christmas Radio"
         type: stream
-        url: "https://listen.181fm.com/181-xcountry_128k.mp3"
+        url: "https://stream.halloweenradio.net/listen/merry_christmas_radio/mp3"
       6:
-        name: "181.FM Christmas Rock"
+        name: "Christmas Lounge - Stupid Potato"
         type: stream
-        url: "https://listen.181fm.com/181-xrock_128k.mp3"
+        url: "https://stupidpotato.com/christmas-lounge/live"
       7:
-        name: "181.FM Christmas R&B"
+        name: "Boomer Xmas - Stupid Potato"
         type: stream
-        url: "https://listen.181fm.com/181-xtrue_128k.mp3"
+        url: "https://stupidpotato.com/boomer-xmas/live"
       8:
-        name: "181.FM Christmas Smooth Jazz"
+        name: "Gen X Xmas - Stupid Potato"
         type: stream
-        url: "https://listen.181fm.com/181-xsmooth_128k.mp3"
+        url: "https://stupidpotato.com/genx-xmas/live"
       9:
-        name: "181.FM Christmas Gospel"
+        name: "Alt Xmas - Stupid Potato"
         type: stream
-        url: "https://listen.181fm.com/181-xgospel_128k.mp3"
+        url: "https://stupidpotato.com/alt-xmas/live"
   4:
     name: "Around the world 2"
     stations:

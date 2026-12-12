@@ -199,9 +199,9 @@ banks:
         type: stream
         url: "https://stream.halloweenradio.net/listen/happy_christmas_radio/mp3"
       5:
-        name: "Merry Christmas Radio"
+        name: "Vintage Christmas - Stupid Potato"
         type: stream
-        url: "https://stream.halloweenradio.net/listen/merry_christmas_radio/mp3"
+        url: "https://stupidpotato.com/vintage-christmas/live"
       6:
         name: "Christmas Lounge - Stupid Potato"
         type: stream

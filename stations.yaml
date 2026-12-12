@@ -176,57 +176,48 @@ banks:
         url: "http://stream0.wfmu.org/sheena"   
 
   3:
-    name: "Podcasts"
+    name: "Christmas"
     stations:
       0:
-        name: "NYT: The Daily"
-        type: podcast
-        url: "https://feeds.simplecast.com/54nAGcIl"
-
+        name: "181.FM Christmas Mix"
+        type: stream
+        url: "https://listen.181fm.com/181-xmix_128k.mp3"
       1:
-        name: "Vox: Today, Explained"
-        type: podcast
-        url: "https://feeds.megaphone.fm/VMP5705694065"
-
+        name: "181.FM Christmas Classics"
+        type: stream
+        url: "https://listen.181fm.com/181-xtraditional_128k.mp3"
       2:
-        name: "Guardian:Today in Focus"
-        type: podcast
-        url: "https://www.theguardian.com/news/series/todayinfocus/podcast.xml"
-
+        name: "181.FM Christmas Oldies"
+        type: stream
+        url: "https://listen.181fm.com/181-xoldies_128k.mp3"
       3:
-        name: "Economist: The Intelligence"
-        type: podcast
-        url: "https://feeds.acast.com/public/shows/theintelligencepodcast"
-
+        name: "181.FM Christmas Standards"
+        type: stream
+        url: "https://listen.181fm.com/181-xstandards_128k.mp3"
       4:
-        name: "NPR: Up First"
-        type: podcast
-        url: "https://feeds.npr.org/510318/podcast.xml"
-
+        name: "181.FM Christmas Swing"
+        type: stream
+        url: "https://listen.181fm.com/181-xswing_128k.mp3"
       5:
-        name: "BBC: Global News Podcast"
-        type: podcast
-        url: "https://podcasts.files.bbci.co.uk/p02nq0gn.rss"
-
+        name: "181.FM Christmas Country"
+        type: stream
+        url: "https://listen.181fm.com/181-xcountry_128k.mp3"
       6:
-        name: "The Daily Stoic"
-        type: podcast
-        url: "https://rss.art19.com/the-daily-stoic"
-
+        name: "181.FM Christmas Rock"
+        type: stream
+        url: "https://listen.181fm.com/181-xrock_128k.mp3"
       7:
-        name: "Webster's Word of the Day"
-        type: podcast
-        url: "https://www.merriam-webster.com/wotd/feed/rss2"
-
+        name: "181.FM Christmas R&B"
+        type: stream
+        url: "https://listen.181fm.com/181-xtrue_128k.mp3"
       8:
-        name: "BirdNote"
-        type: podcast
-        url: "https://feeds.simplecast.com/OB7SrYSf"
-
+        name: "181.FM Christmas Smooth Jazz"
+        type: stream
+        url: "https://listen.181fm.com/181-xsmooth_128k.mp3"
       9:
-        name: "WNYC: On the Media"
-        type: podcast
-        url: "https://feeds.simplecast.com/o4jAFXaw"
+        name: "181.FM Christmas Gospel"
+        type: stream
+        url: "https://listen.181fm.com/181-xgospel_128k.mp3"
   4:
     name: "Around the world 2"
     stations:

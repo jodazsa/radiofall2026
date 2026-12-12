@@ -183,9 +183,9 @@ banks:
         type: stream
         url: "https://ice5.somafm.com/christmas-128-mp3"
       1:
-        name: "SomaFM Christmas Rocks"
+        name: "Christmas Vinyl HD"
         type: stream
-        url: "https://ice5.somafm.com/xmasrocks-128-mp3"
+        url: "https://icecast.walmradio.com:8443/christmas"
       2:
         name: "SomaFM Xmas in Frisko"
         type: stream

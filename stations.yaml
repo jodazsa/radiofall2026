@@ -179,45 +179,45 @@ banks:
     name: "Christmas"
     stations:
       0:
-        name: "SomaFM Christmas Lounge"
+        name: "KOSI 101.1 - Denver"
         type: stream
-        url: "https://ice5.somafm.com/christmas-128-mp3"
+        url: "https://bonneville.cdnstream1.com/2709_48.aac"
       1:
-        name: "Christmas Vinyl HD"
+        name: "Lite FM 106.7 - New York"
         type: stream
-        url: "https://icecast.walmradio.com:8443/christmas"
+        url: "https://stream.revma.ihrhls.com/zc1477"
       2:
-        name: "SomaFM Xmas in Frisko"
+        name: "Magic 106.7 - Boston"
         type: stream
-        url: "https://ice5.somafm.com/xmasinfrisko-128-mp3"
+        url: "https://live.amperwave.net/direct/audacy-wmjxfmaac-imc"
       3:
-        name: "SomaFM Department Store Christmas"
+        name: "Christmas Radio - Portsmouth"
         type: stream
-        url: "https://ice5.somafm.com/deptstore-128-mp3"
+        url: "https://christmasradio.christmasradiogroup.com?platform=website"
       4:
-        name: "Happy Christmas Radio"
+        name: "Heart Xmas - UK"
         type: stream
-        url: "https://stream.halloweenradio.net/listen/happy_christmas_radio/mp3"
+        url: "https://media-ssl.musicradio.com/HeartXmas"
       5:
-        name: "Vintage Christmas - Stupid Potato"
+        name: "Classic FM Christmas - London"
         type: stream
-        url: "https://stupidpotato.com/vintage-christmas/live"
+        url: "https://media-ssl.musicradio.com/ClassicFMXmas"
       6:
-        name: "Christmas Lounge - Stupid Potato"
+        name: "Cherie FM - Paris"
         type: stream
-        url: "https://stupidpotato.com/christmas-lounge/live"
+        url: "https://streaming.nrjaudio.fm/ouuku85n3nje"
       7:
-        name: "Boomer Xmas - Stupid Potato"
+        name: "RFM - Paris"
         type: stream
-        url: "https://stupidpotato.com/boomer-xmas/live"
+        url: "https://rfm.lmn.fm/rfm-live/playlist.m3u8"
       8:
-        name: "Gen X Xmas - Stupid Potato"
+        name: "98.6 Charivari - Nuremberg"
         type: stream
-        url: "https://stupidpotato.com/genx-xmas/live"
+        url: "https://frontend.streamonkey.net/fhn-986charivari/stream/mp3?aggregator=webseite"
       9:
-        name: "Alt Xmas - Stupid Potato"
+        name: "RTL Radio - Germany"
         type: stream
-        url: "https://stupidpotato.com/alt-xmas/live"
+        url: "https://stream.rtlradio.de/rtl-de-national/mp3-192/"
   4:
     name: "Around the world 2"
     stations:
